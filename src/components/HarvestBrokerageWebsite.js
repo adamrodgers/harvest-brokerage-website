@@ -416,8 +416,8 @@ const HarvestBrokerageWebsite = () => {
                   <div className="card-content card-front bg-gradient-to-br from-stone-50 to-stone-100 shadow-xl">
                     <div className="p-6 flex flex-col items-center h-full">
                       {member.name === "Susan Keinat" && (
-                        <div className="w-20 h-20 rounded-full mb-4 flex items-center justify-center shadow-lg" style={{ backgroundColor: "#e8f5e8" }}>
-                          <Users style={{ color: "#407a3c" }} size={28} />
+                        <div className="w-20 h-20 rounded-full mb-4 overflow-hidden relative shadow-lg">
+                          <Image src="/susan.jpeg" alt="Susan Keinat" fill className="object-cover" sizes="80px" />
                         </div>
                       )}
                       {member.name === "Rick Keinat" && (
