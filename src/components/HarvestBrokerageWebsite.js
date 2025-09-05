@@ -261,7 +261,7 @@ const HarvestBrokerageWebsite = () => {
             </h1>
             <div className="w-32 h-1 bg-gradient-to-r from-yellow-600 to-yellow-700 mx-auto mb-6"></div>
             <p className="text-xl md:text-2xl mb-8 text-stone-200 max-w-3xl mx-auto body-font font-light leading-relaxed relative z-10">
-              Food broker specializing in natural foods brokerage and specialty trade grocery segments across the Southwest and Midwest regions.
+              A leading full-service food brokerage company serving established and emerging CPG brands within the Southwest and Midwest markets.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center relative z-10">
               <a href="#about" className="bg-yellow-600 hover:bg-yellow-700 text-white font-bold py-3 px-8 rounded-lg transition-colors duration-200 text-center">
@@ -290,12 +290,9 @@ const HarvestBrokerageWebsite = () => {
 
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
+              <p className="text-lg text-stone-700 leading-relaxed body-font">Harvest Brokerage is a leading food broker specializing in Natural and Specialty food sales and management.</p>
               <p className="text-lg text-stone-700 leading-relaxed body-font">
-                Harvest Brokerage is a leading food broker specializing in natural foods brokerage and the specialty trade grocery segment.
-              </p>
-              <p className="text-lg text-stone-700 leading-relaxed body-font">
-                As an experienced food broker, we believe in building detail-oriented relationships from a solid foundation with retailers across the Southwest and Midwest regions. Our natural foods
-                brokerage expertise serves both emerging and established brands.
+                As an experienced food brokerage company, our team is dedicated to building solid partnerships with the brands we manage ensuring strong growth and expansion within our customer base.
               </p>
 
               <div className="grid grid-cols-2 gap-8 pt-8">
@@ -378,7 +375,7 @@ const HarvestBrokerageWebsite = () => {
                 Key Distribution Partners
               </h3>
               <div className="space-y-4">
-                {["KeHE Distributors", "UNFI Distributors", "Chefs' Warehouse", "Jakes Finer Foods", "Grocers Supply / C&S"].map((distributor, index) => (
+                {["KeHE Distributors", "UNFI Distributors", "Chefs' Warehouse", "Grocers Supply / C&S", "Wholesalers"].map((distributor, index) => (
                   <div key={index} className="text-stone-700 text-lg py-3 px-4 bg-stone-50 rounded-lg body-font font-medium text-center hover:bg-yellow-50 transition-colors duration-200">
                     {distributor}
                   </div>
