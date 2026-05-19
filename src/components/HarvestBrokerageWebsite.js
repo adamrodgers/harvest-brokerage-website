@@ -216,7 +216,7 @@ const HarvestBrokerageWebsite = () => {
 
             {/* Mobile menu button */}
             <div className="md:hidden">
-              <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="text-stone-200 hover:text-yellow-200">
+              <button onClick={() => setIsMenuOpen(!isMenuOpen)} aria-label="Toggle navigation menu" aria-expanded={isMenuOpen} className="text-stone-200 hover:text-yellow-200">
                 {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
               </button>
             </div>
@@ -418,7 +418,7 @@ const HarvestBrokerageWebsite = () => {
                       )}
                       {member.name === "Tori Clough" && (
                         <div className="w-20 h-20 rounded-full mb-4 overflow-hidden relative shadow-lg">
-                          <Image src="/tori.png" alt="Tori Clough" fill className="object-cover" sizes="80px" />
+                          <Image src="/tori.jpg" alt="Tori Clough" fill className="object-cover" sizes="80px" />
                         </div>
                       )}
 
@@ -435,7 +435,7 @@ const HarvestBrokerageWebsite = () => {
                         <div className="mt-4 pt-4 border-t border-stone-300 mb-6">
                           <div className="flex items-center justify-center text-xs text-stone-600 body-font">
                             <Phone className="text-yellow-600 mr-2" size={14} />
-                            <span>{member.phone}</span>
+                            <a href={`tel:${member.phone.replace(/\D/g, "")}`} className="hover:text-yellow-700 transition-colors">{member.phone}</a>
                           </div>
                         </div>
                       </div>
@@ -502,7 +502,9 @@ const HarvestBrokerageWebsite = () => {
                   <Mail className="text-yellow-300 mr-6" size={28} />
                   <div>
                     <p className="font-bold text-lg body-font">Email</p>
-                    <p className="text-stone-200 body-font">info@harvestbrokerage.com</p>
+                    <p className="text-stone-200 body-font">
+                      <a href="mailto:info@harvestbrokerage.com" className="hover:text-yellow-200 transition-colors">info@harvestbrokerage.com</a>
+                    </p>
                   </div>
                 </div>
                 <div className="flex items-center">
@@ -524,6 +526,7 @@ const HarvestBrokerageWebsite = () => {
                   type="text"
                   name="name"
                   placeholder="Your Name"
+                  aria-label="Your name"
                   required
                   className="w-full p-4 rounded-xl bg-white bg-opacity-90 placeholder-stone-500 text-stone-900 border border-stone-300 focus:border-yellow-600 focus:outline-none focus:bg-white body-font transition-all duration-300"
                 />
@@ -531,6 +534,7 @@ const HarvestBrokerageWebsite = () => {
                   type="email"
                   name="email"
                   placeholder="Your Email"
+                  aria-label="Your email"
                   required
                   className="w-full p-4 rounded-xl bg-white bg-opacity-90 placeholder-stone-500 text-stone-900 border border-stone-300 focus:border-yellow-600 focus:outline-none focus:bg-white body-font transition-all duration-300"
                 />
@@ -538,12 +542,14 @@ const HarvestBrokerageWebsite = () => {
                   type="text"
                   name="company"
                   placeholder="Company Name"
+                  aria-label="Company name"
                   className="w-full p-4 rounded-xl bg-white bg-opacity-90 placeholder-stone-500 text-stone-900 border border-stone-300 focus:border-yellow-600 focus:outline-none focus:bg-white body-font transition-all duration-300"
                 />
                 <textarea
                   name="message"
                   rows={4}
                   placeholder="Your Message"
+                  aria-label="Your message"
                   required
                   className="w-full p-4 rounded-xl bg-white bg-opacity-90 placeholder-stone-500 text-stone-900 border border-stone-300 focus:outline-none resize-none focus:border-yellow-600 focus:bg-white body-font transition-all duration-300"
                 />
@@ -567,7 +573,7 @@ const HarvestBrokerageWebsite = () => {
           <div className="text-center">
             <div className="text-3xl font-bold text-yellow-200 mb-3 body-font">Harvest Brokerage</div>
             <p className="mb-6 body-font text-lg font-light">Natural & Specialty Trade Specialists</p>
-            <p className="text-sm text-stone-400 body-font">© 2025 Harvest Brokerage. All rights reserved.</p>
+            <p className="text-sm text-stone-400 body-font">© {new Date().getFullYear()} Harvest Brokerage. All rights reserved.</p>
           </div>
         </div>
       </footer>

@@ -5,7 +5,7 @@ export default function StructuredData() {
     name: "Harvest Brokerage",
     description: "Texas food broker specializing in natural foods brokerage and specialty trade",
     url: "https://harvestbrokerage.com",
-    logo: "https://harvestbrokerage.com/logo.png",
+    logo: "https://harvestbrokerage.com/apple-touch-icon.png",
     foundingDate: "2003",
     founder: [
       {
