@@ -311,7 +311,7 @@ const HarvestBrokerageWebsite = () => {
               </div>
             </div>
 
-            <div className="bg-gradient-to-br from-stone-50 to-stone-100 p-10 rounded-2xl shadow-xl">
+            <div id="services" className="bg-gradient-to-br from-stone-50 to-stone-100 p-10 rounded-2xl shadow-xl scroll-mt-24">
               <h3 className="text-3xl font-bold mb-8 body-font" style={{ color: "#407a3c" }}>
                 Our Services Include
               </h3>
