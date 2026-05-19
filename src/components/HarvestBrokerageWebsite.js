@@ -78,7 +78,6 @@ const HarvestBrokerageWebsite = () => {
       experience: "22+ years experience",
       description: "Established Harvest Brokerage in March 2003. Specializes in headquarter retailer calls, brand management, and promotional planning.",
       phone: "(832) 368-1234",
-      email: "susan@harvestbrokerage.com",
       achievements: ["Founded Harvest Brokerage", "Former National Sales Manager", "Expert in Brand Management", "Retail Relationship Specialist"],
       previousRoles: ["National Sales Manager at Satay", "Account Executive at CrossMark Inc.", "Regional Sales Manager at Tony Chachere's Creole Foods"],
     },
@@ -88,7 +87,6 @@ const HarvestBrokerageWebsite = () => {
       experience: "30+ years experience",
       description: "Joined Harvest Brokerage in April 2010. Expert in distributor relationships and sales execution.",
       phone: "(832) 586-5562",
-      email: "rick@harvestbrokerage.com",
       achievements: ["Distributor Relations Expert", "Sales Execution Specialist", "30+ Years Industry Veteran", "Customer Development Leader"],
       previousRoles: ["Account Manager at Atlanta Foods International", "Customer Development Manager at Advantage Sales and Marketing", "Regional Sales Manager at Tony Chachere's"],
     },
@@ -98,14 +96,10 @@ const HarvestBrokerageWebsite = () => {
       experience: "10+ years experience",
       description: "Team member since 2014, specializing in natural and independent markets with strong retail execution skills.",
       phone: "(281) 690-6707",
-      email: "tori@harvestbrokerage.com",
       achievements: ["Natural Markets Specialist", "Independent Retail Expert", "In-Store Execution Pro", "Rising Industry Leader"],
       previousRoles: ["Sales Representative for Natural and Independent markets", "Progressive advancement through Account Manager to Senior Account Manager"],
     },
   ];
-
-  // Get Tori's contact info for default contact section
-  const defaultContact = teamMembers.find((member) => member.name === "Tori Clough");
 
   return (
     <div className="min-h-screen bg-stone-50" style={{ fontFamily: "'Inter', sans-serif" }}>
@@ -439,13 +433,9 @@ const HarvestBrokerageWebsite = () => {
                         </div>
 
                         <div className="mt-4 pt-4 border-t border-stone-300 mb-6">
-                          <div className="flex items-center justify-center text-xs text-stone-600 body-font mb-2">
+                          <div className="flex items-center justify-center text-xs text-stone-600 body-font">
                             <Phone className="text-yellow-600 mr-2" size={14} />
                             <span>{member.phone}</span>
-                          </div>
-                          <div className="flex items-center justify-center text-xs text-stone-600 body-font">
-                            <Mail className="text-yellow-600 mr-2" size={14} />
-                            <span>{member.email}</span>
                           </div>
                         </div>
                       </div>

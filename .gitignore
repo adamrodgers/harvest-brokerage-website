@@ -22,7 +22,27 @@ deploy.sh
 
 # misc
 .DS_Store
+Thumbs.db
 *.pem
+*.log
+*.swp
+*~
+
+# editors / IDEs
+.vscode/
+.idea/
+
+# AI tooling — never commit
+.claude/
+.claude.json
+CLAUDE.md
+AGENTS.md
+.cursor/
+.cursorrules
+.aider*
+.continuerules
+.windsurfrules
+.github/copilot-instructions.md
 
 # debug
 npm-debug.log*
