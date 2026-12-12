@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Menu, X, Phone, Mail, MapPin, Users, Target, Award, Handshake, Plus, Minus, FlipHorizontal } from "lucide-react";
 import Image from "next/image";
 
@@ -9,6 +9,9 @@ const HarvestBrokerageWebsite = () => {
   const [formStatus, setFormStatus] = useState("");
   const [expandedService, setExpandedService] = useState(null);
   const [flippedCard, setFlippedCard] = useState(null);
+  // Start with the build year (matches the static HTML), then show the visitor's year.
+  const [year, setYear] = useState(process.env.BUILD_YEAR);
+  useEffect(() => setYear(String(new Date().getFullYear())), []);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -573,7 +576,7 @@ const HarvestBrokerageWebsite = () => {
           <div className="text-center">
             <div className="text-3xl font-bold text-yellow-200 mb-3 body-font">Harvest Brokerage</div>
             <p className="mb-6 body-font text-lg font-light">Natural & Specialty Trade Specialists</p>
-            <p className="text-sm text-stone-400 body-font">© {new Date().getFullYear()} Harvest Brokerage. All rights reserved.</p>
+            <p className="text-sm text-stone-400 body-font">© {year} Harvest Brokerage. All rights reserved.</p>
           </div>
         </div>
       </footer>

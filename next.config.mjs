@@ -9,6 +9,10 @@ const nextConfig = {
   compress: true,
   poweredByHeader: false,
   generateEtags: false,
+  // Inlined at build time, so the pre-rendered HTML and the browser bundle agree on it.
+  env: {
+    BUILD_YEAR: String(new Date().getFullYear()),
+  },
 };
 
 export default nextConfig;
